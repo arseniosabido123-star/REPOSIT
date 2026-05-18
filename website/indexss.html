@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonifacio Lebasnon Jr | BSIT Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --red:#c4161c;
+    --yellow:#ffcc00;
+    --dark:#2b2b2b;
+    --light:#fff7e6;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+}
+
+/* HEADER */
+header{
+    background:var(--red);
+    color:white;
+    padding:25px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:var(--yellow);
+}
+
+/* HERO */
+.hero{
+    padding:80px 10%;
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero h2{
+    font-size:3rem;
+    color:var(--red);
+}
+
+.hero span{
+    color:var(--yellow);
+    background:var(--red);
+    padding:0 10px;
+    border-radius:6px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:1.1rem;
+}
+
+.badge{
+    display:inline-block;
+    background:var(--yellow);
+    color:var(--dark);
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:700;
+}
+
+/* SECTION TITLE */
+.section-title{
+    text-align:center;
+    font-size:2.2rem;
+    margin-bottom:40px;
+    color:var(--red);
+}
+
+/* ABOUT */
+.about{
+    padding:80px 10%;
+    background:white;
+}
+
+.about-card{
+    max-width:900px;
+    margin:auto;
+    background:var(--light);
+    border:3px dashed var(--red);
+    padding:40px;
+    border-radius:20px;
+}
+
+/* EDUCATION – MENU STYLE */
+.education{
+    padding:80px 10%;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.menu-item{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.menu-item h3{
+    color:var(--red);
+    margin-bottom:10px;
+}
+
+/* PROJECTS */
+.projects{
+    padding:80px 10%;
+    background:var(--red);
+    color:white;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.project{
+    background:white;
+    color:var(--dark);
+    padding:25px;
+    border-radius:20px;
+    position:relative;
+}
+
+.project::before{
+    content:"🍗";
+    font-size:2rem;
+    position:absolute;
+    top:-20px;
+    right:20px;
+}
+
+/* CONTACT */
+.contact{
+    padding:80px 10%;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,textarea{
+    padding:14px;
+    border-radius:10px;
+    border:2px solid var(--red);
+    font-family:'Poppins',sans-serif;
+}
+
+button{
+    background:var(--red);
+    color:white;
+    border:none;
+    padding:14px;
+    border-radius:30px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+button:hover{
+    background:var(--yellow);
+    color:var(--dark);
+}
+
+/* FOOTER */
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ANDOK’S CREW 🍗</h1>
+    <nav>
+        <a href="#about">Profile</a>
+        <a href="#education">Training</a>
+        <a href="#projects">Specialties</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Hello! I’m a <span>Bonifacio Lebasnon Jr </span></h2>
+        <p>
+            A hardworking Andok’s crew member and 3rd-year Information Technology student.
+            I bring discipline, teamwork, and tech skills—served hot and fresh 🔥
+        </p>
+        <div class="badge">✔ Reliable • ✔ Fast Learner • ✔ Tech-Savvy</div>
+    </div>
+    <img src="profile.jpg" alt="Profile" style="width:100%;border-radius:30px;">
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">Crew Profile</h2>
+    <div class="about-card">
+        <p>
+            I am a dedicated BSIT student who balances academics and work as an Andok’s crew member.
+            My experience in customer service strengthened my communication skills, time management,
+            and responsibility—values I also apply in system development and IT projects.
+        </p>
+    </div>
+</section>
+
+<section id="education" class="education">
+    <h2 class="section-title">Training & Education Menu</h2>
+    <div class="menu">
+        <div class="menu-item">
+            <h3>Elementary Meal</h3>
+            <p>Insert School Name</p>
+        </div>
+        <div class="menu-item">
+            <h3>Junior High Combo</h3>
+            <p>Insert School Name</p>
+        </div>
+        <div class="menu-item">
+            <h3>Senior High Special</h3>
+            <p>Insert School Name</p>
+        </div>
+        <div class="menu-item">
+            <h3>College Main Dish</h3>
+            <p>BS Information Technology – 3rd Year</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <h2 class="section-title">Crew Specialties</h2>
+    <div class="project-grid">
+        <div class="project">
+            <h3>Web Application</h3>
+            <p>Responsive system designed for efficiency and usability.</p>
+        </div>
+        <div class="project">
+            <h3>UI/UX Design</h3>
+            <p>Clean layouts inspired by customer-friendly experiences.</p>
+        </div>
+        <div class="project">
+            <h3>System Development</h3>
+            <p>End-to-end solutions with real-world application.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact the Crew</h2>
+    <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button>Send Order</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Andok’s Crew Portfolio | Served with Passion 🍗
+</footer>
+
+</body>
+</html>
